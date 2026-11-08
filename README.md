@@ -1,14 +1,20 @@
 <div align="center">
 
-# Geiner Fallas Araya
+<h1>Geiner Fallas Araya</h1>
 
-### Bachiller en Ingeniería Informática  
-**Software Developer · IT Support · Full Stack Development**
+<h3>Bachiller en Ingeniería Informática</h3>
+<p><b>Software Developer · IT Support · Full Stack Development</b></p>
 
-📍 Costa Rica
+<p>📍 Costa Rica</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-GeinerFA-181717?style=for-the-badge&logo=github)](https://github.com/GeinerFA)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Geiner%20Fallas-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/geiner-fallas-araya-145357174)
+<p>
+  <a href="https://github.com/GeinerFA">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-GeinerFA-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/geiner-fallas-araya-145357174">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Geiner_Fallas-0A66C2?style=for-the-badge" />
+  </a>
+</p>
 
 </div>
 
@@ -39,54 +45,54 @@ Paralelamente, desarrollo soluciones web y aplicaciones **Full Stack**, aplicand
 ### Lenguajes
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=DD0031" />
+  <img alt="React" src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=DD0031" />
 </p>
 
 ### Backend y desarrollo web
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/ASP.NET-000000?style=for-the-badge&logo=dotnet&logoColor=512BD4" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+  <img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-000000?style=for-the-badge&logo=dotnet&logoColor=FFFFFF" />
 </p>
 
 ### Bases de datos
 
 <p>
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-  <img src="https://img.shields.io/badge/Mongoose-000000?style=for-the-badge&logo=mongoose&logoColor=880000" />
-  <img src="https://img.shields.io/badge/Oracle%20Database-000000?style=for-the-badge&logo=oracle&logoColor=F80000" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <img alt="Mongoose" src="https://img.shields.io/badge/Mongoose-000000?style=for-the-badge&logo=mongoose&logoColor=880000" />
+  <img alt="Oracle Database" src="https://img.shields.io/badge/Oracle_Database-000000?style=for-the-badge&logo=oracle&logoColor=F80000" />
 </p>
 
 ### Herramientas y despliegue
 
 <p>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/MongoDB%20Compass-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+  <img alt="MongoDB Compass" src="https://img.shields.io/badge/MongoDB_Compass-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" />
 </p>
 
 ### Sistemas, soporte y redes
 
 <p>
-  <img src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=windows&logoColor=0078D4" />
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/Cisco-000000?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
-  <img src="https://img.shields.io/badge/Technical%20Support-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Troubleshooting-000000?style=for-the-badge" />
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logoColor=0078D4" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img alt="Cisco" src="https://img.shields.io/badge/Cisco-000000?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
+  <img alt="Technical Support" src="https://img.shields.io/badge/Technical_Support-000000?style=for-the-badge" />
+  <img alt="Troubleshooting" src="https://img.shields.io/badge/Troubleshooting-000000?style=for-the-badge" />
 </p>
 
 **Conocimientos adicionales:** TCP/IP, routing, switching, redes inalámbricas, gestión de incidencias, configuración de hardware, gestión de usuarios, accesos, permisos y firma digital.
@@ -118,21 +124,20 @@ La solución integra un sitio web público con un panel administrativo para la g
 ### Tecnologías
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img alt="Mongoose" src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
 <p>
   <a href="https://pvinterculturas.org">
-    <img src="https://img.shields.io/badge/Ver%20proyecto-Online-0A66C2?style=for-the-badge" />
+    <img alt="Ver proyecto" src="https://img.shields.io/badge/Ver_proyecto-Online-0A66C2?style=for-the-badge" />
   </a>
-
   <a href="https://github.com/GeinerFA/FP_PV_INTERCULTURAS">
-    <img src="https://img.shields.io/badge/Ver%20repositorio-GitHub-181717?style=for-the-badge&logo=github" />
+    <img alt="Ver repositorio" src="https://img.shields.io/badge/Ver_repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -165,9 +170,15 @@ Universidad Castro Carazo
 
 <div align="center">
 
-### Contacto
+<h3>Contacto</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Geiner%20Fallas%20Araya-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/geiner-fallas-araya-145357174)
-[![GitHub](https://img.shields.io/badge/GitHub-GeinerFA-181717?style=for-the-badge&logo=github)](https://github.com/GeinerFA)
+<p>
+  <a href="https://www.linkedin.com/in/geiner-fallas-araya-145357174">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Geiner_Fallas_Araya-0A66C2?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/GeinerFA">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-GeinerFA-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 </div>
