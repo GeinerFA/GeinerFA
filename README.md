@@ -19,7 +19,6 @@ Desarrollo aplicaciones web completas, desde el modelo de datos hasta la puesta 
 | **[Anthony Jimenez Wildlife](https://www.anthonyjimenezwildlife.com/es)** | Sitio bilingüe para una agencia de tours de naturaleza, con traducción automática y panel administrativo. | Next.js, TypeScript, PostgreSQL, Prisma, Cloudinary |
 | **[Soda Chaparral](https://soda-chaparral.vercel.app)** | Menú digital con código QR que el propio negocio actualiza desde un panel. | Next.js, TypeScript, PostgreSQL, Drizzle, Cloudinary |
 
-El código de estos proyectos es privado. Con gusto explico su arquitectura y mis decisiones técnicas en una entrevista.
 
 ### Código abierto para revisar
 
